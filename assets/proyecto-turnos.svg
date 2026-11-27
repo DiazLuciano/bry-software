@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <title id="title">Clinic scheduling panel</title>
+  <desc id="desc">A weekly appointment calendar for a clinic, with a patient list on the left and coloured appointment blocks.</desc>
+  <defs>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A23BFF"/>
+      <stop offset=".52" stop-color="#5655FF"/>
+      <stop offset="1" stop-color="#10C9F4"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="20" stdDeviation="26" flood-color="#1E1B4B" flood-opacity=".10"/>
+    </filter>
+    <clipPath id="window-clip">
+      <rect x="90" y="70" width="1020" height="660" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="800" fill="#F1EFFB"/>
+  <rect x="90" y="70" width="1020" height="660" rx="18" fill="#FFFFFF" stroke="#E2E1F2" filter="url(#soft)"/>
+
+  <g clip-path="url(#window-clip)">
+    <rect x="90" y="70" width="1020" height="46" fill="#FBFAFF"/>
+    <circle cx="116" cy="93" r="4.5" fill="#E3E2F0"/>
+    <circle cx="134" cy="93" r="4.5" fill="#E3E2F0"/>
+    <circle cx="152" cy="93" r="4.5" fill="#E3E2F0"/>
+    <line x1="90" y1="116" x2="1110" y2="116" stroke="#EDECF7"/>
+
+    <!-- Patient list -->
+    <rect x="90" y="116" width="260" height="614" fill="#FBFAFF"/>
+    <line x1="350" y1="116" x2="350" y2="730" stroke="#EDECF7"/>
+
+    <rect x="114" y="146" width="112" height="9" rx="4.5" fill="#1E1B4B"/>
+    <rect x="114" y="163" width="72" height="5" rx="2.5" fill="#C9C8DE"/>
+
+    <g>
+      <rect x="114" y="184" width="212" height="78" rx="12" fill="#FFFFFF" stroke="#ECEBF7"/>
+      <circle cx="136" cy="210" r="14" fill="#EEF2FF"/>
+      <circle cx="136" cy="206" r="4" fill="#A9B4E8"/>
+      <path d="M128 217c2-4.5 5-6 8-6s6 1.5 8 6" fill="#A9B4E8"/>
+      <rect x="158" y="202" width="92" height="6" rx="3" fill="#CFCEE2"/>
+      <rect x="158" y="215" width="60" height="5" rx="2.5" fill="#E4E3F0"/>
+      <rect x="158" y="232" width="48" height="18" rx="9" fill="#EEF2FF"/>
+      <rect x="168" y="238" width="28" height="5" rx="2.5" fill="#4F46E5" opacity=".55"/>
+    </g>
+    <g>
+      <rect x="114" y="278" width="212" height="78" rx="12" fill="#FFFFFF" stroke="#ECEBF7"/>
+      <circle cx="136" cy="304" r="14" fill="#F5EDFF"/>
+      <circle cx="136" cy="300" r="4" fill="#C4A6EA"/>
+      <path d="M128 311c2-4.5 5-6 8-6s6 1.5 8 6" fill="#C4A6EA"/>
+      <rect x="158" y="296" width="78" height="6" rx="3" fill="#CFCEE2"/>
+      <rect x="158" y="309" width="92" height="5" rx="2.5" fill="#E4E3F0"/>
+      <rect x="158" y="326" width="48" height="18" rx="9" fill="#F5EDFF"/>
+      <rect x="168" y="332" width="28" height="5" rx="2.5" fill="#A23BFF" opacity=".45"/>
+    </g>
+    <g>
+      <rect x="114" y="372" width="212" height="78" rx="12" fill="#FFFFFF" stroke="#ECEBF7"/>
+      <circle cx="136" cy="398" r="14" fill="#E9F7FD"/>
+      <circle cx="136" cy="394" r="4" fill="#8FD3E8"/>
+      <path d="M128 405c2-4.5 5-6 8-6s6 1.5 8 6" fill="#8FD3E8"/>
+      <rect x="158" y="390" width="96" height="6" rx="3" fill="#CFCEE2"/>
+      <rect x="158" y="403" width="55" height="5" rx="2.5" fill="#E4E3F0"/>
+      <rect x="158" y="420" width="48" height="18" rx="9" fill="#E9F7FD"/>
+      <rect x="168" y="426" width="28" height="5" rx="2.5" fill="#10C9F4" opacity=".6"/>
+    </g>
+    <g>
+      <rect x="114" y="466" width="212" height="78" rx="12" fill="#FFFFFF" stroke="#ECEBF7"/>
+      <circle cx="136" cy="492" r="14" fill="#F5F3FF"/>
+      <circle cx="136" cy="488" r="4" fill="#B4B0E0"/>
+      <path d="M128 499c2-4.5 5-6 8-6s6 1.5 8 6" fill="#B4B0E0"/>
+      <rect x="158" y="484" width="72" height="6" rx="3" fill="#CFCEE2"/>
+      <rect x="158" y="497" width="86" height="5" rx="2.5" fill="#E4E3F0"/>
+      <rect x="158" y="514" width="48" height="18" rx="9" fill="#EEF2FF"/>
+      <rect x="168" y="520" width="28" height="5" rx="2.5" fill="#4F46E5" opacity=".55"/>
+    </g>
+
+    <!-- Calendar header -->
+    <rect x="374" y="142" width="152" height="10" rx="5" fill="#1E1B4B"/>
+    <rect x="374" y="160" width="98" height="6" rx="3" fill="#C9C8DE"/>
+    <rect x="986" y="138" width="100" height="36" rx="18" fill="#4F46E5"/>
+    <rect x="1010" y="153" width="52" height="6" rx="3" fill="#FFFFFF" opacity=".9"/>
+
+    <!-- Week header -->
+    <text x="426" y="236" font-family="Geist, Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#8A87A6" text-anchor="middle">12</text>
+    <text x="568" y="236" font-family="Geist, Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#8A87A6" text-anchor="middle">13</text>
+    <circle cx="710" cy="230" r="16" fill="#4F46E5"/>
+    <text x="710" y="236" font-family="Geist, Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">14</text>
+    <text x="852" y="236" font-family="Geist, Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#8A87A6" text-anchor="middle">15</text>
+    <text x="994" y="236" font-family="Geist, Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#8A87A6" text-anchor="middle">16</text>
+    <line x1="374" y1="248" x2="1086" y2="248" stroke="#EDECF7"/>
+
+    <!-- Grid -->
+    <g stroke="#F1F0F9">
+      <line x1="374" y1="296" x2="1086" y2="296"/>
+      <line x1="374" y1="344" x2="1086" y2="344"/>
+      <line x1="374" y1="392" x2="1086" y2="392"/>
+      <line x1="374" y1="440" x2="1086" y2="440"/>
+      <line x1="374" y1="488" x2="1086" y2="488"/>
+      <line x1="374" y1="536" x2="1086" y2="536"/>
+      <line x1="374" y1="584" x2="1086" y2="584"/>
+      <line x1="374" y1="632" x2="1086" y2="632"/>
+      <line x1="374" y1="680" x2="1086" y2="680"/>
+    </g>
+    <g stroke="#F5F4FB">
+      <line x1="516" y1="248" x2="516" y2="680"/>
+      <line x1="658" y1="248" x2="658" y2="680"/>
+      <line x1="800" y1="248" x2="800" y2="680"/>
+      <line x1="942" y1="248" x2="942" y2="680"/>
+    </g>
+
+    <!-- Appointments -->
+    <g>
+      <rect x="382" y="258" width="126" height="64" rx="8" fill="#EEF2FF"/>
+      <rect x="382" y="258" width="4" height="64" rx="2" fill="#4F46E5"/>
+      <rect x="396" y="272" width="80" height="6" rx="3" fill="#6B68A0"/>
+      <rect x="396" y="284" width="56" height="5" rx="2.5" fill="#B9B7CE"/>
+      <circle cx="492" cy="280" r="8" fill="#C7D2FE"/>
+    </g>
+    <g>
+      <rect x="382" y="430" width="126" height="70" rx="8" fill="#F7F5FF"/>
+      <rect x="382" y="430" width="4" height="70" rx="2" fill="#5655FF"/>
+      <rect x="396" y="444" width="72" height="6" rx="3" fill="#6B68A0"/>
+      <rect x="396" y="456" width="90" height="5" rx="2.5" fill="#B9B7CE"/>
+      <circle cx="492" cy="452" r="8" fill="#DCD8FA"/>
+    </g>
+    <g>
+      <rect x="524" y="326" width="126" height="88" rx="8" fill="#F5EDFF"/>
+      <rect x="524" y="326" width="4" height="88" rx="2" fill="#A23BFF"/>
+      <rect x="538" y="340" width="86" height="6" rx="3" fill="#6B68A0"/>
+      <rect x="538" y="352" width="62" height="5" rx="2.5" fill="#B9B7CE"/>
+      <rect x="538" y="374" width="44" height="16" rx="8" fill="#FFFFFF" opacity=".7"/>
+    </g>
+    <g>
+      <rect x="524" y="550" width="126" height="58" rx="8" fill="#F7F5FF"/>
+      <rect x="524" y="550" width="4" height="58" rx="2" fill="#5655FF"/>
+      <rect x="538" y="564" width="70" height="6" rx="3" fill="#6B68A0"/>
+      <rect x="538" y="576" width="88" height="5" rx="2.5" fill="#B9B7CE"/>
+    </g>
+    <g>
+      <rect x="666" y="258" width="126" height="54" rx="8" fill="#E9F7FD"/>
+      <rect x="666" y="258" width="4" height="54" rx="2" fill="#10C9F4"/>
+      <rect x="680" y="272" width="74" height="6" rx="3" fill="#4E7D8C"/>
+      <rect x="680" y="284" width="52" height="5" rx="2.5" fill="#A8CFDA"/>
+    </g>
+    <g>
+      <rect x="666" y="408" width="126" height="78" rx="8" fill="#EEF2FF"/>
+      <rect x="666" y="408" width="4" height="78" rx="2" fill="#5655FF"/>
+      <rect x="680" y="422" width="82" height="6" rx="3" fill="#6B68A0"/>
+      <rect x="680" y="434" width="58" height="5" rx="2.5" fill="#B9B7CE"/>
+      <circle cx="776" cy="430" r="8" fill="#C7D2FE"/>
+    </g>
+    <g>
+      <rect x="808" y="486" width="126" height="92" rx="8" fill="#F5F3FF"/>
+      <rect x="808" y="486" width="4" height="92" rx="2" fill="#A23BFF"/>
+      <rect x="822" y="500" width="78" height="6" rx="3" fill="#6B68A0"/>
+      <rect x="822" y="512" width="92" height="5" rx="2.5" fill="#B9B7CE"/>
+      <rect x="822" y="536" width="54" height="16" rx="8" fill="#FFFFFF" opacity=".7"/>
+    </g>
+    <g>
+      <rect x="950" y="302" width="126" height="64" rx="8" fill="#EEF2FF"/>
+      <rect x="950" y="302" width="4" height="64" rx="2" fill="#4F46E5"/>
+      <rect x="964" y="316" width="68" height="6" rx="3" fill="#6B68A0"/>
+      <rect x="964" y="328" width="86" height="5" rx="2.5" fill="#B9B7CE"/>
+      <circle cx="1060" cy="324" r="8" fill="#C7D2FE"/>
+    </g>
+    <g>
+      <rect x="950" y="558" width="126" height="58" rx="8" fill="#E9F7FD"/>
+      <rect x="950" y="558" width="4" height="58" rx="2" fill="#10C9F4"/>
+      <rect x="964" y="572" width="74" height="6" rx="3" fill="#4E7D8C"/>
+      <rect x="964" y="584" width="56" height="5" rx="2.5" fill="#A8CFDA"/>
+    </g>
+  </g>
+</svg>

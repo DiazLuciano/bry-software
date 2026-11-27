@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "title": "Bry Software | Custom software for your business",
+    "description": "We build custom software for businesses in Buenos Aires and worldwide. Simple, clear tools shaped around the way your team works."
+  },
+  "a11y": {
+    "skipLink": "Skip to content",
+    "primaryNav": "Main navigation",
+    "mobileNav": "Navigation menu",
+    "footerNav": "Footer links",
+    "language": "Language",
+    "switchToEs": "View this page in Spanish",
+    "switchToEn": "View this page in English",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "carousel": "Project carousel",
+    "carouselRole": "carousel",
+    "slideRole": "slide",
+    "prev": "Previous project",
+    "next": "Next project",
+    "goTo": "Go to: {title}",
+    "status": "Project {current} of {total}",
+    "external": "Opens in a new tab.",
+    "assurances": "How we work"
+  },
+  "header": {
+    "logoAlt": "Bry Software",
+    "home": "Bry Software — Back to top",
+    "cta": "Let's talk"
+  },
+  "nav": {
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Buenos Aires · Worldwide",
+    "headline": "Software built around how your business works.",
+    "sub": "Simple, fast tools designed for the way you work. Tell us what's slowing you down and we'll tell you how we'd fix it.",
+    "ctaPrimary": "Tell us about your project",
+    "ctaSecondary": "See our work",
+    "note": "No commitment. We reply within one business day.",
+    "imageAlt": "A Bry Software management dashboard with orders, key figures, and team activity."
+  },
+  "assurances": {
+    "items": [
+      {
+        "title": "A reply within 24 hours",
+        "text": "Write to us and we'll get back to you the next business day."
+      },
+      {
+        "title": "Clear scope and price",
+        "text": "You know what's included and what it costs before we start."
+      },
+      {
+        "title": "Talk to the people building it",
+        "text": "The team that writes the code is the team that answers you."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "Three ways to get your business unstuck",
+    "intro": "We don't sell technology. We solve specific problems with the right tool.",
+    "items": [
+      {
+        "title": "Custom software",
+        "text": "We build the tool your business actually needs, shaped around how your team works. No extra features, no parallel spreadsheets."
+      },
+      {
+        "title": "Modernisation",
+        "text": "We update ageing systems so they run faster, with fewer errors and without relying on a single person."
+      },
+      {
+        "title": "AI assistants",
+        "text": "We add practical AI assistants to your workflows so your team gets hours back from repetitive work."
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Real work, real problems",
+    "intro": "Three examples of what we've built and the problem each one solved.",
+    "hint": "Swipe or use the arrows to see more",
+    "items": [
+      {
+        "title": "Scheduling for a clinic",
+        "tag": "Management panel",
+        "text": "Front desk, practitioners, and admin stopped juggling paper schedules. The whole day is now organised from one place.",
+        "alt": "Weekly schedule and patient list in a clinic's appointment panel."
+      },
+      {
+        "title": "Bookings for a yoga studio",
+        "tag": "Online booking",
+        "text": "Students book and pay from their phones, and the front desk no longer coordinates every class over chat.",
+        "alt": "A yoga class booking app shown on two phone screens."
+      },
+      {
+        "title": "Ordering for a distributor",
+        "tag": "Client portal",
+        "text": "Customers place orders without calling, and the team plans the day's deliveries from a single list.",
+        "alt": "An ordering portal with a product catalogue and order summary."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Clients",
+    "title": "What changes when the software works for you",
+    "items": [
+      {
+        "quote": "Every change used to depend on one person. Now the team handles it and we have the information at hand.",
+        "author": "Laura G.",
+        "role": "Coordinator at a clinic in Palermo"
+      },
+      {
+        "quote": "They understood us quickly. Within weeks we had something we already used every day.",
+        "author": "Martín R.",
+        "role": "Owner of a yoga studio"
+      },
+      {
+        "quote": "We stopped taking orders over the phone. The team got two hours a day back.",
+        "author": "Carolina S.",
+        "role": "Manager at a distributor"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "A small team, direct and to the point",
+    "text": "Bry Software started in Buenos Aires to help businesses that already have something working make it work better. We take on a few projects at a time, work directly with the people who make decisions, and explain every step in plain language. If something doesn't need to be built, we say so: we'd rather ship a simple solution people use every day than a big idea that never gets off the ground.",
+    "signature": "The Bry Software team"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Tell us what you need to solve",
+    "intro": "Fill in the form and we'll reply with next steps. If you'd rather, send us an email.",
+    "responseNote": "We reply within one business day.",
+    "finalCta": "Ready to build something worth building? Let's talk.",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "message": "Message",
+      "messagePlaceholder": "Tell us what your business does and what you want to improve.",
+      "hint": "We only use your details to reply.",
+      "submit": "Send message",
+      "sending": "Sending…",
+      "success": "Got it. Your message is in. We'll reply within one business day.",
+      "error": "We couldn't send the form. Email us directly at hola@brysoftware.com.",
+      "fallback": "Prefer email?"
+    }
+  },
+  "footer": {
+    "logoAlt": "Bry Software",
+    "tagline": "Custom software for businesses ready to move forward.",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "email": "hola@brysoftware.com",
+    "copyright": "© {year} Bry Software. All rights reserved.",
+    "madeIn": "Buenos Aires, Argentina · Projects worldwide"
+  }
+}

@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bry Software | Software a medida para tu negocio</title>
+  <meta name="description" content="Desarrollamos software a medida para negocios de Buenos Aires y del mundo. Herramientas simples, claras y adaptadas a cómo trabaja tu equipo.">
+  <meta name="theme-color" content="#fdfdff">
+  <link rel="icon" href="assets/05-bry-icono-cuadrado.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var lang = 'es';
+      try {
+        if (localStorage.getItem('bry-lang') === 'en') { lang = 'en'; }
+      } catch (error) {}
+      root.lang = lang;
+      if (lang !== 'es') {
+        root.classList.add('i18n-loading');
+        window.setTimeout(function () {
+          root.classList.remove('i18n-loading');
+        }, 1200);
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bry Software">
+  <meta property="og:title" content="Bry Software | Software a medida para tu negocio">
+  <meta property="og:description" content="Desarrollamos software a medida para negocios de Buenos Aires y del mundo. Herramientas simples, claras y adaptadas a cómo trabaja tu equipo.">
+  <meta property="og:image" content="assets/og-bry-software.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bry Software | Software a medida para tu negocio">
+  <meta name="twitter:description" content="Desarrollamos software a medida para negocios de Buenos Aires y del mundo. Herramientas simples, claras y adaptadas a cómo trabaja tu equipo.">
+  <meta name="twitter:image" content="assets/og-bry-software.png">
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/script.js" defer></script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Bry Software",
+      "description": "Desarrollo de software a medida para negocios de Buenos Aires y del mundo.",
+      "email": "hola@brysoftware.com",
+      "areaServed": ["Buenos Aires", "Argentina", "Worldwide"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Buenos Aires",
+        "addressCountry": "AR"
+      }
+    }
+  </script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main" data-i18n="a11y.skipLink">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Bry Software — Ir al inicio" data-i18n-aria-label="header.home">
+        <img src="assets/bry-logo-compact.svg" alt="Bry Software" width="120" height="48" data-i18n="header.logoAlt">
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal" data-i18n-aria-label="a11y.primaryNav">
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#nosotros" data-i18n="nav.about">Nosotros</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-aria-label="a11y.language">
+          <button class="lang-btn is-active" type="button" lang="es" data-lang="es" aria-pressed="true" aria-label="Ver la página en español" data-i18n-aria-label="a11y.switchToEs">ES</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button class="lang-btn" type="button" lang="en" data-lang="en" aria-pressed="false" aria-label="Ver la página en inglés" data-i18n-aria-label="a11y.switchToEn">EN</button>
+        </div>
+
+        <a class="btn btn-primary header-cta" href="#contacto" data-i18n="header.cta">Hablemos</a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú" data-i18n-aria-label="a11y.menuOpen">
+          <span class="menu-toggle-bar" aria-hidden="true"></span>
+          <span class="menu-toggle-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="Menú de navegación" data-i18n-aria-label="a11y.mobileNav">
+        <a class="mobile-link" href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a class="mobile-link" href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a class="mobile-link" href="#nosotros" data-i18n="nav.about">Nosotros</a>
+        <a class="mobile-link" href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <a class="btn btn-primary mobile-cta" href="#contacto" data-i18n="header.cta">Hablemos</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Estudio de software en Buenos Aires · Clientes en todo el mundo</p>
+          <h1 id="hero-title" data-i18n="hero.headline">El software que tu negocio necesita, hecho a tu medida.</h1>
+          <p class="hero-sub" data-i18n="hero.sub">Herramientas simples y rápidas, pensadas para cómo trabajás. Contanos qué te frena y te decimos cómo lo resolvemos.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#contacto">
+              <span data-i18n="hero.ctaPrimary">Cuéntanos tu proyecto</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#proyectos" data-i18n="hero.ctaSecondary">Ver proyectos</a>
+          </div>
+          <p class="hero-note">
+            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M14.5 7 9 12.5 6 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="hero.note">Sin compromiso. Respondemos en menos de 24 horas hábiles.</span>
+          </p>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/hero-producto.svg" alt="Panel de gestión de Bry Software con pedidos, indicadores y actividad del equipo." width="1200" height="900" fetchpriority="high" decoding="async" data-i18n="hero.imageAlt">
+        </div>
+      </div>
+    </section>
+
+    <section class="assurances" aria-label="Cómo trabajamos" data-i18n-aria-label="a11y.assurances">
+      <div class="container">
+        <ul class="assurance-list">
+          <li>
+            <span class="assurance-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" focusable="false"><path d="M16.5 5.5 8 14l-4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="assurance-copy">
+              <strong data-i18n="assurances.items.0.title">Respuesta en 24 h</strong>
+              <span data-i18n="assurances.items.0.text">Escribinos y te contestamos al siguiente día hábil.</span>
+            </span>
+          </li>
+          <li>
+            <span class="assurance-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" focusable="false"><path d="M16.5 5.5 8 14l-4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="assurance-copy">
+              <strong data-i18n="assurances.items.1.title">Precio y alcance claros</strong>
+              <span data-i18n="assurances.items.1.text">Antes de empezar sabés qué incluye y cuánto cuesta.</span>
+            </span>
+          </li>
+          <li>
+            <span class="assurance-icon" aria-hidden="true">
+              <svg viewBox="0 0 20 20" width="18" height="18" focusable="false"><path d="M16.5 5.5 8 14l-4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="assurance-copy">
+              <strong data-i18n="assurances.items.2.title">Hablás con quien programa</strong>
+              <span data-i18n="assurances.items.2.text">El equipo que construye es el que te responde.</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="services.eyebrow">Qué hacemos</p>
+          <h2 id="services-title" data-i18n="services.title">Tres formas de destrabar tu negocio</h2>
+          <p class="section-intro" data-i18n="services.intro">No vendemos tecnología: resolvemos problemas concretos con la herramienta adecuada.</p>
+        </div>
+
+        <ul class="service-grid">
+          <li class="service-card">
+            <span class="service-num" aria-hidden="true">01</span>
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" focusable="false"><rect x="3" y="4.5" width="22" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 9.5h22" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 14l2.5 2.5L8.5 19M13.5 19h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 data-i18n="services.items.0.title">Software a medida</h3>
+            <p data-i18n="services.items.0.text">Construimos la herramienta que tu negocio necesita, adaptada a cómo trabaja tu equipo. Sin funciones de más ni planillas paralelas.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num" aria-hidden="true">02</span>
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" focusable="false"><path d="M23.5 12a9.5 9.5 0 0 0-16.6-5.2M4.5 16a9.5 9.5 0 0 0 16.6 5.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M23.5 5v7h-7M4.5 23v-7h7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 data-i18n="services.items.1.title">Modernización</h3>
+            <p data-i18n="services.items.1.text">Actualizamos tus sistemas antiguos para que corran más rápido, con menos errores y sin depender de una sola persona.</p>
+          </li>
+          <li class="service-card">
+            <span class="service-num" aria-hidden="true">03</span>
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="26" height="26" focusable="false"><path d="M12 4l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M22 16l1 3 3 1-3 1-1 3-1-3-3-1 3-1z" fill="currentColor"/></svg>
+            </span>
+            <h3 data-i18n="services.items.2.title">Asistentes con IA</h3>
+            <p data-i18n="services.items.2.text">Sumamos asistentes inteligentes a tus flujos de trabajo para que tu equipo gane horas en tareas repetitivas.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="proyectos" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="projects.eyebrow">Proyectos</p>
+          <h2 id="projects-title" data-i18n="projects.title">Trabajo real, problemas reales</h2>
+          <p class="section-intro" data-i18n="projects.intro">Tres ejemplos de lo que construimos y del problema que resolvieron.</p>
+        </div>
+
+        <div class="carousel" data-carousel>
+          <div class="carousel-viewport" data-carousel-viewport tabindex="0" role="group" aria-roledescription="carrusel" aria-label="Carrusel de proyectos" aria-describedby="carousel-hint" data-i18n-aria-roledescription="a11y.carouselRole" data-i18n-aria-label="a11y.carousel">
+            <div class="carousel-track" data-carousel-track>
+              <div class="carousel-slide" role="group" aria-roledescription="diapositiva" aria-label="Turnos para una clínica" data-i18n-aria-roledescription="a11y.slideRole" data-i18n-aria-label="projects.items.0.title">
+                <figure class="project-figure">
+                  <img src="assets/proyecto-turnos.svg" alt="Agenda semanal y listado de pacientes en el panel de turnos de una clínica." width="1200" height="800" loading="lazy" decoding="async" data-i18n="projects.items.0.alt">
+                </figure>
+                <div class="project-body">
+                  <p class="project-tag" data-i18n="projects.items.0.tag">Panel de gestión</p>
+                  <h3 data-i18n="projects.items.0.title">Turnos para una clínica</h3>
+                  <p class="project-text" data-i18n="projects.items.0.text">Recepción, profesionales y administración dejaron de cruzar agendas en papel: todo el día se organiza desde un solo panel.</p>
+                </div>
+              </div>
+              <div class="carousel-slide" role="group" aria-roledescription="diapositiva" aria-label="Reservas para un estudio de yoga" data-i18n-aria-roledescription="a11y.slideRole" data-i18n-aria-label="projects.items.1.title">
+                <figure class="project-figure">
+                  <img src="assets/proyecto-reservas.svg" alt="Aplicación de reservas de clases de yoga en dos pantallas de celular." width="1200" height="800" loading="lazy" decoding="async" data-i18n="projects.items.1.alt">
+                </figure>
+                <div class="project-body">
+                  <p class="project-tag" data-i18n="projects.items.1.tag">Reservas online</p>
+                  <h3 data-i18n="projects.items.1.title">Reservas para un estudio de yoga</h3>
+                  <p class="project-text" data-i18n="projects.items.1.text">Los alumnos reservan y pagan desde el celular, y la recepción dejó de coordinar cada clase por mensaje.</p>
+                </div>
+              </div>
+              <div class="carousel-slide" role="group" aria-roledescription="diapositiva" aria-label="Pedidos para una distribuidora" data-i18n-aria-roledescription="a11y.slideRole" data-i18n-aria-label="projects.items.2.title">
+                <figure class="project-figure">
+                  <img src="assets/proyecto-pedidos.svg" alt="Portal de pedidos con catálogo de productos y resumen del pedido." width="1200" height="800" loading="lazy" decoding="async" data-i18n="projects.items.2.alt">
+                </figure>
+                <div class="project-body">
+                  <p class="project-tag" data-i18n="projects.items.2.tag">Portal de clientes</p>
+                  <h3 data-i18n="projects.items.2.title">Pedidos para una distribuidora</h3>
+                  <p class="project-text" data-i18n="projects.items.2.text">Sus clientes hacen el pedido sin llamar y el equipo arma la logística del día desde un solo listado.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-footer">
+            <p class="carousel-hint" id="carousel-hint" data-i18n="projects.hint">Deslizá o usá las flechas para ver más</p>
+            <div class="carousel-dots" data-carousel-dots></div>
+            <div class="carousel-arrows">
+              <button class="arrow-btn" type="button" data-carousel-prev aria-label="Proyecto anterior" data-i18n-aria-label="a11y.prev">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="arrow-btn" type="button" data-carousel-next aria-label="Proyecto siguiente" data-i18n-aria-label="a11y.next">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </div>
+          <p class="sr-only" aria-live="polite" aria-atomic="true" data-carousel-status></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="testimonials.eyebrow">Clientes</p>
+          <h2 id="testimonials-title" data-i18n="testimonials.title">Lo que cambia cuando el software juega a favor</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <figure class="testimonial">
+            <blockquote data-i18n="testimonials.items.0.quote">Antes cada cambio dependía de una persona. Hoy el equipo resuelve solo y nosotros tenemos la información a mano.</blockquote>
+            <figcaption>
+              <span class="testimonial-name" data-i18n="testimonials.items.0.author">Laura G.</span>
+              <span class="testimonial-role" data-i18n="testimonials.items.0.role">Coordinadora de una clínica en Palermo</span>
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote data-i18n="testimonials.items.1.quote">Nos entendieron rápido. En pocas semanas teníamos algo que ya usábamos todos los días.</blockquote>
+            <figcaption>
+              <span class="testimonial-name" data-i18n="testimonials.items.1.author">Martín R.</span>
+              <span class="testimonial-role" data-i18n="testimonials.items.1.role">Dueño de un estudio de yoga</span>
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote data-i18n="testimonials.items.2.quote">Dejamos de tomar pedidos por teléfono. El equipo recuperó dos horas por día.</blockquote>
+            <figcaption>
+              <span class="testimonial-name" data-i18n="testimonials.items.2.author">Carolina S.</span>
+              <span class="testimonial-role" data-i18n="testimonials.items.2.role">Gerenta de una distribuidora</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--about" id="nosotros" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="about.eyebrow">Quiénes somos</p>
+          <h2 id="about-title" data-i18n="about.title">Un equipo chico, directo y sin vueltas</h2>
+        </div>
+        <div class="about-body">
+          <p data-i18n="about.text">Bry Software nació en Buenos Aires para ayudar a negocios que ya tienen algo funcionando y quieren que funcione mejor. Trabajamos pocos proyectos a la vez, en contacto directo con quienes toman las decisiones, y explicamos cada paso en lenguaje claro. Si algo no hace falta construirlo, lo decimos: preferimos una solución simple que se use todos los días antes que una idea grande que nunca arranca.</p>
+          <p class="about-signature">
+            <img src="assets/02-bry-simbolo.svg" alt="" width="28" height="28" aria-hidden="true">
+            <span data-i18n="about.signature">El equipo de Bry Software</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow eyebrow--light" data-i18n="contact.eyebrow">Contacto</p>
+            <h2 id="contact-title" data-i18n="contact.title">Contanos qué necesitás resolver</h2>
+            <p class="contact-intro" data-i18n="contact.intro">Completá el formulario y te respondemos con los próximos pasos. Si preferís, escribinos por mail.</p>
+            <p class="contact-note">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v5.2l3.4 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span data-i18n="contact.responseNote">Respondemos en menos de 24 horas hábiles.</span>
+            </p>
+            <a class="contact-email" href="mailto:hola@brysoftware.com">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              hola@brysoftware.com
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <form id="contact-form" name="contacto" method="POST" action="/" data-netlify="true" netlify netlify-honeypot="bot-field" aria-describedby="form-hint">
+              <input type="hidden" name="form-name" value="contacto">
+              <p class="hp-field" aria-hidden="true">
+                <label for="bot-field">No completar</label>
+                <input id="bot-field" name="bot-field" type="text" tabindex="-1" autocomplete="off">
+              </p>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="name" data-i18n="contact.form.name">Nombre</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required placeholder="Tu nombre" data-i18n-placeholder="contact.form.namePlaceholder">
+                </div>
+                <div class="field">
+                  <label for="email" data-i18n="contact.form.email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required placeholder="tu@email.com" data-i18n-placeholder="contact.form.emailPlaceholder">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message" data-i18n="contact.form.message">Mensaje</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Contanos qué hace tu negocio y qué querés mejorar." data-i18n-placeholder="contact.form.messagePlaceholder"></textarea>
+              </div>
+
+              <p class="form-hint" id="form-hint" data-i18n="contact.form.hint">Usamos tus datos solo para responderte.</p>
+
+              <button class="btn btn-primary form-submit" type="submit">
+                <span data-i18n="contact.form.submit">Enviar mensaje</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+
+              <p class="form-fallback">
+                <span data-i18n="contact.form.fallback">¿Preferís el mail?</span>
+                <a href="mailto:hola@brysoftware.com">hola@brysoftware.com</a>
+              </p>
+            </form>
+          </div>
+        </div>
+
+        <p class="contact-closing" data-i18n="contact.finalCta">¿Listo para construir algo grande? Hablemos.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo" href="#top" aria-label="Bry Software — Ir al inicio" data-i18n-aria-label="header.home">
+          <img src="assets/bry-logo-compact-white.svg" alt="Bry Software" width="110" height="44" data-i18n="footer.logoAlt">
+        </a>
+        <p class="footer-tagline" data-i18n="footer.tagline">Software a medida para negocios que quieren avanzar.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Enlaces del pie de página" data-i18n-aria-label="a11y.footerNav">
+        <a href="https://www.linkedin.com/company/bry-software" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="footer.linkedin">LinkedIn</span>
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path d="M8 16l8-8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="sr-only" data-i18n="a11y.external">Se abre en una pestaña nueva.</span>
+        </a>
+        <a href="https://github.com/bry-software" target="_blank" rel="noopener noreferrer">
+          <span data-i18n="footer.github">GitHub</span>
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false"><path d="M8 16l8-8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="sr-only" data-i18n="a11y.external">Se abre en una pestaña nueva.</span>
+        </a>
+        <a href="mailto:hola@brysoftware.com">
+          <span data-i18n="footer.email">hola@brysoftware.com</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p data-i18n="footer.copyright">© 2026 Bry Software. Todos los derechos reservados.</p>
+      <p data-i18n="footer.madeIn">Buenos Aires, Argentina · Proyectos en todo el mundo</p>
+    </div>
+  </footer>
+</body>
+</html>
