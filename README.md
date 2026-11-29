@@ -12,8 +12,14 @@ js/script.js                Mobile menu, active nav, carousel, Netlify form
 locales/es.json             Spanish copy (default)
 locales/en.json             English copy (same keys as es.json)
 netlify.toml                Publish root, security + cache headers
-assets/                     Logos, SVG product mockups, OG image, touch icon
+assets/                     Corrected brand SVGs, web lockups, mockups, OG image, touch icon
 ```
+
+## Brand assets
+
+The designer's corrected SVGs are the source of truth and live in `assets/` as `01`–`05`: horizontal logo, standalone symbol, white logo, black logo and square app icon. The correction fixes the symbol's top margin (so the stroke is no longer clipped) and lowers the `SOFTWARE` line so it clears the descender of the `Y`.
+
+Header and footer use `assets/bry-logo-header.svg` and `assets/bry-logo-footer.svg`. These are not redrawings: each is the corrected `04` / `03` artwork with a viewBox tightened around the content. The 720×240 masters leave roughly half the canvas empty, so dropping them straight into an 80px header renders the wordmark tiny. Keep the masters as the source; if the mark changes, edit them there and regenerate the two web lockups. `apple-touch-icon.png` and `og-bry-software.png` are rendered from `05` and the footer lockup.
 
 ## Run locally
 
@@ -55,13 +61,12 @@ These are placeholders or representative content, not real client material:
 - **Testimonials:** "Laura G.", "Martín R." and "Carolina S." are fictional placeholders. Replace them with approved client quotes and correct roles, or remove the section.
 - **Project images:** `assets/proyecto-*.svg` and `assets/hero-producto.svg` are custom SVG mockups drawn for this build. Swap them for real screenshots when available; keep the same aspect ratio (1200×800 for projects, 1200×900 for the hero) or adjust `aspect-ratio` in CSS.
 - **OG image:** `assets/og-bry-software.png` is Spanish-only. Make `og:image` an absolute URL once the domain is known, and add a canonical link.
-- **Logo variants:** `assets/bry-logo-compact.svg` and `assets/bry-logo-compact-white.svg` are compact lockups derived from the supplied symbol and wordmark. The supplied master files are untouched. The masters' `SOFTWARE` line is illegible at header size, so the compact versions are used in the header and footer.
 
 `DESIGN.md`, `LICENSE` and this README are served publicly because Netlify publishes the root. Move them out of the publish directory if you prefer.
 
 ## Design system
 
-The site follows `DESIGN.md`: indigo palette (`#4f46e5` primary, `#312e81` strong, `#c7d2fe` soft, `#eef2ff` surface, `#1e1b4b` text), Geist typography, 4/8/12/16/24/32/48 spacing, 8–18px radii and restrained motion. The supplied logo's purple → blue gradient is used only in the brand mark and product mockups.
+The site follows `DESIGN.md`: indigo palette (`#4f46e5` primary, `#312e81` strong, `#c7d2fe` soft, `#eef2ff` surface, `#1e1b4b` text), Geist typography, 4/8/12/16/24/32/48 spacing, 8–12px radii plus pill controls, and restrained motion. The supplied logo's purple → blue gradient is used only in the brand mark and product mockups.
 
 Breakpoints are exactly `768px` and `1024px`. The header collapses into an accessible disclosure menu below 1024px. The carousel uses native CSS scroll-snap for touch/swipe, with arrow buttons, dots, Home/End/arrow keys and a polite live region; it has no autoplay. Reduced-motion preferences disable smooth scrolling and transitions.
 

@@ -377,7 +377,7 @@ main:focus {
 
 .logo img {
   width: auto;
-  height: 42px;
+  height: 54px;
 }
 
 .site-nav {
@@ -947,8 +947,8 @@ main:focus {
 }
 
 .about-signature img {
-  width: 24px;
-  height: 24px;
+  width: 32px;
+  height: 32px;
 }
 
 /* --------------------------------------------------------------------------
@@ -1173,7 +1173,7 @@ main:focus {
 
 .footer-logo img {
   width: auto;
-  height: 42px;
+  height: 56px;
 }
 
 .footer-tagline {
@@ -1323,7 +1323,7 @@ main:focus {
   }
 
   .logo img {
-    height: 48px;
+    height: 60px;
   }
 
   .site-nav {
