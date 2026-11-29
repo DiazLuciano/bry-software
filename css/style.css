@@ -377,7 +377,7 @@ main:focus {
 
 .logo img {
   width: auto;
-  height: 54px;
+  height: 50px;
 }
 
 .site-nav {
@@ -1225,6 +1225,10 @@ main:focus {
    -------------------------------------------------------------------------- */
 
 @media (min-width: 768px) {
+  .logo img {
+    height: 54px;
+  }
+
   .header-cta {
     display: inline-flex;
   }

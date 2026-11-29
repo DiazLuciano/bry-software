@@ -1,3 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="-10 -10 120 120" role="img" aria-label="Bry symbol">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A23BFF"/><stop offset=".52" stop-color="#5655FF"/><stop offset="1" stop-color="#10C9F4"/></linearGradient></defs><g transform="translate(0 9)" fill="none" stroke="url(#g)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"><path d="M27 20 V48 C27 54 31 57 37 54 L73 36 C83 31 83 25 73 20 L38 4"/><path d="M27 54 C27 61 32 65 39 61 L74 44 C84 39 84 33 74 28"/></g>
-</svg>

@@ -12,14 +12,18 @@ js/script.js                Mobile menu, active nav, carousel, Netlify form
 locales/es.json             Spanish copy (default)
 locales/en.json             English copy (same keys as es.json)
 netlify.toml                Publish root, security + cache headers
-assets/                     Corrected brand SVGs, web lockups, mockups, OG image, touch icon
+favicon.ico                 Root fallback for clients that request /favicon.ico
+assets/                     Product mockups and OG image
+brand/                      New logo masters, web-sized derivatives, icons, manifest
 ```
 
 ## Brand assets
 
-The designer's corrected SVGs are the source of truth and live in `assets/` as `01`–`05`: horizontal logo, standalone symbol, white logo, black logo and square app icon. The correction fixes the symbol's top margin (so the stroke is no longer clipped) and lowers the `SOFTWARE` line so it clears the descender of the `Y`.
+The current brand package lives in `brand/`: `logo.png` / `logo-dark.png` (white wordmark, for dark surfaces), `logo-light.png` (dark wordmark, as delivered), `bry-symbol.png` (1024×1024), `bry-profile.png`, and `icons/` (favicons, Apple touch icon, PWA icons and `site.webmanifest`). The masters are 1420×570 transparent PNGs; `brand/README.md` documents the extraction.
 
-Header and footer use `assets/bry-logo-header.svg` and `assets/bry-logo-footer.svg`. These are not redrawings: each is the corrected `04` / `03` artwork with a viewBox tightened around the content. The 720×240 masters leave roughly half the canvas empty, so dropping them straight into an 80px header renders the wordmark tiny. Keep the masters as the source; if the mark changes, edit them there and regenerate the two web lockups. `apple-touch-icon.png` and `og-bry-software.png` are rendered from `05` and the footer lockup.
+The header uses `brand/logo-light-web-320.png`, a 320px web derivative with the `Bry` and `SOFTWARE` lines set to the brand navy (`#0B0E1C`). The delivered `logo-light.png` keeps the `SOFTWARE` line white, so it disappears on a white header; the web derivative fixes only that contrast. The footer uses `brand/logo-white-320.png`, and the About signature uses `brand/bry-symbol-96.png`. Full-size masters stay in `brand/` for future use; the page never loads them.
+
+Header logo heights are 50px (mobile), 54px (768px) and 60px (1024px+); the footer logo is 56px. `assets/og-bry-software.png` is rendered from the white web logo. Favicons and the manifest are linked from `brand/icons/`; a copy of the favicon also sits at the repository root for clients that request `/favicon.ico` directly.
 
 ## Run locally
 
